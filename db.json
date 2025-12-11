@@ -1,0 +1,21 @@
+{
+  "assessments": [
+    {
+      "id": "1",
+      "name": "Textile Production Q4 2024",
+      "sector": "textile",
+      "date": "2024-12-01",
+      "status": "completed",
+      "totalEmissions": 2450.5,
+      "phases": {
+        "rawMaterial": 850.2,
+        "manufacturing": 980.3,
+        "distribution": 320.5,
+        "use": 180.8,
+        "disposal": 118.7
+      },
+      "createdAt": "2024-12-01T00:00:00Z",
+      "updatedAt": "2024-12-01T00:00:00Z"
+    }
+  ]
+}
